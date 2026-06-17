@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Woman Create Calendar 2026</title>
+    <link rel="stylesheet" href="./readable.css">
+  </head>
+  <body>
+    <header class="hero">
+      <div>
+        <p class="eyebrow">Woman Create</p>
+        <h1>Календарь встреч</h1>
+        <p class="lead">Темы, даты, форматы и ожидаемый результат встреч. Страница только для чтения.</p>
+      </div>
+      <div class="hero-meta" id="updated"></div>
+    </header>
+
+    <main>
+      <section class="filters" aria-label="Фильтры календаря">
+        <button class="chip active" data-month="all">Все месяцы</button>
+        <button class="chip" data-month="Июнь 2026">Июнь</button>
+        <button class="chip" data-month="Июль 2026">Июль</button>
+        <button class="chip" data-month="Август 2026">Август</button>
+        <select id="tariff">
+          <option value="all">Все тарифы</option>
+          <option>Глобал</option>
+          <option>Локал</option>
+          <option>Инфинити</option>
+          <option>все тарифы</option>
+        </select>
+      </section>
+
+      <section class="month-list" id="calendar"></section>
+    </main>
+
+    <script src="./readable.js"></script>
+  </body>
+</html>
